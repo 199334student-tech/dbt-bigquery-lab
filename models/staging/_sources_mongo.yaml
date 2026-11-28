@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_mongo
+    database: grounded-apogee-514710-q9
+    schema: raw_mongo_us
+    tables:
+      - name: raw_pracownicy
