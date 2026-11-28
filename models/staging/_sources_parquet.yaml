@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_parquet
+    database: grounded-apogee-514710-q9
+    schema: raw_parquet_us
+    tables:
+      - name: raw_transakcje
